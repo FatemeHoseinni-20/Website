@@ -1,0 +1,87 @@
+.titlebar{
+    margin: 0px;
+    position: fixed;
+    top: 0px;
+    height: 60px;
+    background-color: black;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    gap: 25px;
+}
+.titlebar a{
+    text-decoration: none;
+    color: white;
+    padding: ;
+}
+.gallery img{
+    width: 250px;
+    height: 300px;
+    border-radius: 10%;
+}
+.bottombar{
+     background-color: black;
+     margin: 0px;
+    position: fixed;
+    bottom: 0px;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    word-spacing: 4cm;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: flex;
+    gap: 25px;
+    padding: 20px;   
+}
+.bottombar a{
+    text-decoration: none;
+    color: white;
+
+}
+.searchbar input{
+    width: 100hv;
+    background-color: black;
+}
+body{
+    background-color: black;
+}
+.searchbar a{
+    color: white;
+    text-decoration: none;
+}
+.explroing{
+    border-radius: 10%;
+    border-color: rgb(0, 0, 0);
+    background-color: black;
+    color: white;
+}
+.explroing img{
+    width: 250px;
+    height: 300px;
+    gap: 0px;
+    align-items: center;
+    border-radius: 10%;
+}
+.explroing input{
+    width: 100vh;
+}
+.mainbar{
+    color: white;
+}
+.mainbar small{
+    color: gray;
+}
+.mainbar img{
+    border-radius: 10px;
+}
+i{
+    color:white;
+}
